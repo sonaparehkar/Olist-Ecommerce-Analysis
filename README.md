@@ -1,10 +1,12 @@
 
-# Olist E-Commerce Performance Analysis | Power BI
+# Olist E-Commerce Performance Analysis | Power BI & Excel
 
 ## 1. Project Overview
 
-This project presents an analysis of the Brazilian Olist e-commerce dataset using Power BI.
-The goal of this project is to analyze sales performance, delivery times, and customer satisfaction using interactive dashboards.
+
+This project presents an analysis of the Brazilian Olist e-commerce dataset using Microsoft Power BI and Excel.
+
+The goal is to analyze business performance, delivery efficiency, and customer satisfaction using data preparation, KPI calculations, and interactive dashboards.
 
 ## 2. Business Questions
 
@@ -153,6 +155,8 @@ Based on my analysis, I would recommend the following:
 | Olist_Ecommerce_Analysis.pbit | Power BI report template |
 | Executive_Overview.png | Executive dashboard screenshot |
 | Customer_Delivery_Analysis.png | Customer and delivery dashboard screenshot |
+| Olist_Ecommerce_Excel_Analysis.xlsx | Excel analysis workbook |
+| Excel_Dashboard.png | Excel dashboard screenshot |
 | README.md | Project documentation |
 
 ## 13. How to Use the Power BI Template
@@ -166,7 +170,6 @@ Based on my analysis, I would recommend the following:
 
 The Power BI template contains the report design, data model, relationships, and DAX calculations without the imported dataset.
 
-The original dataset is not redistributed in this repository.
 
 ## 14. Skills Demonstrated
 
@@ -180,6 +183,42 @@ The original dataset is not redistributed in this repository.
 - Identifying potential data quality issues
 - Interpreting dashboard results
 
+
+## 15. Excel Data Analysis
+
+The same e-commerce dataset was analyzed using Microsoft Excel to practice data preparation, analysis, and dashboard creation.
+
+### Excel Dashboard
+
+![Excel Dashboard](Excel_Dashboard.png)
+
+### Excel Skills Demonstrated
+
+- Power Query: importing, cleaning, and transforming CSV data.
+- XLOOKUP (XVERWEIS): combining customer and order information.
+- PivotTables (Pivot-Tabellen) and PivotCharts: analyzing orders by region.
+- Slicers (Datenschnitte) and conditional formatting.
+- Excel functions: IF, OR, COUNTIF, COUNTIFS, SUMIF, SUMIFS, and AVERAGE.
+- KPI calculation and dashboard creation.
+
+### Key Findings
+
+| KPI | Value |
+|---|---:|
+| Total Orders | 99,441 |
+| Total Payments | R$16.01M |
+| Average Delivery Time | 12.50 days |
+| Overall Late Delivery Rate | 6.77% |
+| Late Delivery Rate in Maranhão | 17.43% |
+
+## 16. Data License
+
+The dataset is provided by Olist on Kaggle under the
+[CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+I used this dataset to practice data analysis with Power BI and Excel.
+
+The dataset and its adapted versions are shared under the same license for non-commercial use.
 
 ## Author
 
